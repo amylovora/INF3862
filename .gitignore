@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+datos/*.zip
+datos/raw/
+datos/procesados/
+entregas/E2/resultados/
