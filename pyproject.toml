@@ -1,5 +1,0 @@
-[project]
-name = "inf3862-proyecto"
-version = "0.2.0"
-requires-python = ">=3.11,<3.14"
-dependencies = ["pandas>=2.2,<4", "pyarrow>=16,<25", "duckdb>=1.2,<2", "matplotlib>=3.8,<4", "ipykernel>=6.29,<8", "reportlab>=4.2,<5"]
